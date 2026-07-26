@@ -14,7 +14,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.22.1",
+    "express": "^4.22.2",
     "express-router-group": "^0.1.4",
     "jsonwebtoken": "^9.0.3"
   },
